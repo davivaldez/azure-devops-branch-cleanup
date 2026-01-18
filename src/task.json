@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Microsoft/azure-pipelines-task-lib/master/tasks.schema.json",
+  "id": "2a3b962d-a51a-4e2c-9151-6fff86201fd1",
+  "name": "BranchCleanup",
+  "friendlyName": "Branch Cleanup Task",
+  "description": "Task to clean up old branches in a repository.",
+  "helpMarkDown": "",
+  "category": "Utility",
+  "author": "Davi Rodrigue",
+  "version": {
+    "Major": 1,
+    "Minor": 0,
+    "Patch": 0
+  },
+  "instanceNameFormat": "Branch Cleanup Task",
+  "inputs": [
+    {
+      "name": "dryRun",
+      "type": "boolean",
+      "label": "Dry Run",
+      "defaultValue": true,
+      "required": false,
+      "helpMarkDown": "If true, the task will simulate branch deletion without actually deleting them."
+    },
+    {
+      "name": "branchAge",
+      "type": "string",
+      "label": "Branch Age (days)",
+      "defaultValue": "30",
+      "required": false,
+      "helpMarkDown": "The minimum age of branches (in days) to be considered for deletion."
+    }
+  ],
+  "execution": {
+    "Node20_1": {
+      "target": "index.js"
+    }
+  }
+}

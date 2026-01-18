@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/node": "^25.0.9"
+  },
+  "dependencies": {
+    "azure-devops-node-api": "^15.1.2"
+  }
+}
